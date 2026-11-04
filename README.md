@@ -19,7 +19,7 @@ The existing Formspree endpoint is preserved. The form sends name, email, coachi
 
 ## Content maintenance
 
-Update prices in both the package cards and form options/data-plan attributes together. Confirm group schedules before changing them. Add testimonials only with genuine approved athlete feedback. No placeholder booking links or unverified testimonials are included.
+Update prices in both the coaching cards and form options/data-plan attributes together. Confirm group schedules before changing them. Add testimonials only with genuine approved athlete feedback. No placeholder booking links or unverified testimonials are included.
 
 ## Publishing
 
@@ -37,4 +37,6 @@ The homepage uses three supplied group photos and two muted training clips in a 
 
 ## Winter coaching
 
-`/winter-coaching/` presents the spring 2027 campaign using the existing $100/$150 monthly coaching packages. Ten new places is a manually maintained campaign statement; update it on the homepage, coaching page and winter page as availability changes. The contact form accepts winter-specific enquiry options. Race names are examples; no race dates or affiliation are claimed.
+`/winter-coaching/` presents the spring 2027 campaign using the single $100 CAD/month coaching offer. Ten new places is a manually maintained campaign statement; update it on the homepage, coaching page and winter page as availability changes. The contact form accepts winter-specific enquiry options. Race names are examples; no race dates or affiliation are claimed.
+
+The single coaching option retains the former Personalized inclusions. Monthly 1:1 biomechanics sessions are no longer advertised as an included tier. Winter enquiries identify the seasonal goal, not a different pricing tier. Old package query links resolve to the current offer.

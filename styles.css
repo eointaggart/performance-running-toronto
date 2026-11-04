@@ -90,3 +90,6 @@ nav a[aria-current="page"]{text-decoration:underline;text-underline-offset:7px}
 @media(min-width:801px){.header nav{gap:22px}.header .brand-logo{width:210px}}
 @media(min-width:801px) and (max-width:1100px){.header nav{gap:12px;font-size:12px}.header .brand-logo{width:150px}.winter-hero-grid{gap:32px}.winter-hero h1{font-size:54px}}
 @media(max-width:800px){.winter-hero{padding-block:48px}.winter-hero-grid,.winter-intro,.winter-faq{grid-template-columns:1fr;gap:32px}.winter-hero h1{font-size:clamp(48px,9vw,68px);letter-spacing:-2px}.winter-photo{min-height:0;aspect-ratio:4/3}.winter-photo img{object-position:center 65%}.winter-banner>.wrap{align-items:flex-start;flex-direction:column;gap:14px}.winter-banner strong{font-size:20px}}
+
+/* One coaching offer with a comfortable reading width. */
+.plans.single-plan{grid-template-columns:minmax(0,760px);justify-content:center}

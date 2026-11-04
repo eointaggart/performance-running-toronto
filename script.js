@@ -27,7 +27,16 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
   if (legacyRoutes[window.location.hash]) window.location.replace(legacyRoutes[window.location.hash]);
 }
 const interest = document.querySelector('#interest');
-const selectedPlan = new URLSearchParams(window.location.search).get('plan');
+const requestedPlan = new URLSearchParams(window.location.search).get('plan');
+// Keep previously shared package links useful after simplifying the offer.
+const legacyPlans = {
+  'Personalized — $100/month': 'Running coaching — $100/month',
+  'Performance — $150/month': 'Running coaching — $100/month',
+  'Winter coaching — help me choose': 'Winter coaching — $100/month',
+  'Winter Personalized — $100/month': 'Winter coaching — $100/month',
+  'Winter Performance — $150/month': 'Winter coaching — $100/month'
+};
+const selectedPlan = legacyPlans[requestedPlan] || requestedPlan;
 if (interest && selectedPlan && Array.from(interest.options).some(option => option.value === selectedPlan)) {
   interest.value = selectedPlan;
 }
